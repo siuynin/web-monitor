@@ -63,10 +63,6 @@
   "down": false
  },
  "thevietnamcompass.com": {
-  "down": true,
-  "since": 1796347504.02032,
-  "last_alert": 1796347504.02032,
-  "alerts": 1,
-  "error": "Quá thời gian phản hồi (15s)"
+  "down": false
  }
 }
