@@ -27,7 +27,11 @@
   "down": false
  },
  "thuexedulichtaynguyen.com": {
-  "down": false
+  "down": true,
+  "since": 1796868011.5031967,
+  "last_alert": 1796868011.5031967,
+  "alerts": 1,
+  "error": "HTTP 503 Service Unavailable"
  },
  "lalisa.edu.vn": {
   "down": false
