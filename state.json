@@ -36,11 +36,7 @@
   "down": false
  },
  "linkcons.com.vn": {
-  "down": true,
-  "since": 1797233471.6665382,
-  "last_alert": 1797233471.6665382,
-  "alerts": 1,
-  "error": "HTTP 500 Internal Server Error"
+  "down": false
  },
  "sieuthitourtoancau.com": {
   "down": false
