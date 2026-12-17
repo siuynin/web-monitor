@@ -39,11 +39,7 @@
   "down": false
  },
  "sieuthitourtoancau.com": {
-  "down": true,
-  "since": 1797505290.383026,
-  "last_alert": 1797505290.383026,
-  "alerts": 1,
-  "error": "Quá thời gian phản hồi (15s)"
+  "down": false
  },
  "vietkimfruit.vn": {
   "down": false
@@ -64,11 +60,7 @@
   "down": false
  },
  "taxiquynhon7724h.com": {
-  "down": true,
-  "since": 1797505290.383026,
-  "last_alert": 1797505290.383026,
-  "alerts": 1,
-  "error": "Quá thời gian phản hồi (15s)"
+  "down": false
  },
  "thevietnamcompass.com": {
   "down": false
