@@ -27,7 +27,11 @@
   "down": false
  },
  "thuexedulichtaynguyen.com": {
-  "down": false
+  "down": true,
+  "since": 1797620799.7090387,
+  "last_alert": 1797620799.7090387,
+  "alerts": 1,
+  "error": "Quá thời gian phản hồi (15s)"
  },
  "lalisa.edu.vn": {
   "down": false
