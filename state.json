@@ -52,7 +52,11 @@
   "down": false
  },
  "clovergroupvn.com": {
-  "down": false
+  "down": true,
+  "since": 1797824854.3773668,
+  "last_alert": 1797824854.3773668,
+  "alerts": 1,
+  "error": "Không kết nối được: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
  },
  "hoanglan.com.vn": {
   "down": false
