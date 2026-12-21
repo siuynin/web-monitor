@@ -29,9 +29,9 @@
  "thuexedulichtaynguyen.com": {
   "down": true,
   "since": 1797885118.703071,
-  "last_alert": 1797885360.5889215,
-  "alerts": 1,
-  "error": "HTTP 500 Internal Server Error"
+  "last_alert": 1797888977.6554458,
+  "alerts": 2,
+  "error": "Quá thời gian phản hồi (15s)"
  },
  "lalisa.edu.vn": {
   "down": false
