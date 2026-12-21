@@ -197,3 +197,5 @@
 2026-12-21 10:22:54,thuydungcoffee.com,KHÔI PHỤC,sau 26 giây
 2026-12-21 10:22:46,tourforyou.com.vn,KHÔI PHỤC,sau 26 giây
 2026-12-21 10:22:47,clovergroupvn.com,KHÔI PHỤC,sau 26 giây
+2026-12-21 10:25:57,ztastone.com,LỖI,"Không kết nối được: NewConnectionError(""HTTPConnection(host='ztastone.com', port=80): Failed to establish a new connection: [Errno 111] Connection refused"")"
+2026-12-21 10:25:56,clovergroupvn.com,LỖI,"Không kết nối được: NewConnectionError(""HTTPConnection(host='clovergroupvn.com', port=80): Failed to establish a new connection: [Errno 111] Connection refused"")"
