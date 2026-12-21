@@ -205,3 +205,4 @@
 2026-12-21 10:44:08,thevietnamcompass.com,LỖI,"Không kết nối được: NewConnectionError(""HTTPConnection(host='thevietnamcompass.com', port=80): Failed to establish a new connection: [Errno 111] Connection refused"")"
 2026-12-21 10:44:52,thevietnamcompass.com,KHÔI PHỤC,sau 1 phút 29 giây
 2026-12-21 10:47:02,clovergroupvn.com,LỖI,"Không kết nối được: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
+2026-12-21 10:48:00,clovergroupvn.com,KHÔI PHỤC,sau 1 phút 0 giây

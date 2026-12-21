@@ -25,7 +25,7 @@
   "since": 1797823769.9424124,
   "last_alert": 1797823769.9424124,
   "alerts": 1,
-  "error": "Quá thời gian phản hồi (15s)"
+  "error": "Không kết nối được: NewConnectionError(\"HTTPConnection(host='thuydungcoffee.com', port=80): Failed to establish a new connection: [Errno 111] Connection refused\")"
  },
  "xgreenfarm.com": {
   "down": false
@@ -52,11 +52,7 @@
   "down": false
  },
  "clovergroupvn.com": {
-  "down": true,
-  "since": 1797824854.3773668,
-  "last_alert": 1797824854.3773668,
-  "alerts": 1,
-  "error": "Không kết nối được: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
+  "down": false
  },
  "hoanglan.com.vn": {
   "down": false
