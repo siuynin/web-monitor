@@ -3,7 +3,11 @@
   "down": false
  },
  "bpidoor.com": {
-  "down": false
+  "down": true,
+  "since": 1797823348.5431285,
+  "last_alert": 1797823348.5431285,
+  "alerts": 1,
+  "error": "Không kết nối được: NewConnectionError(\"HTTPConnection(host='bpidoor.com', port=80): Failed to establish a new connection: [Errno 111] Connection refused\")"
  },
  "tomgiongso1.vn": {
   "down": false
@@ -12,16 +16,28 @@
   "down": false
  },
  "vigortvn.com": {
-  "down": false
+  "down": true,
+  "since": 1797823348.5431285,
+  "last_alert": 1797823348.5431285,
+  "alerts": 1,
+  "error": "Không kết nối được: NewConnectionError(\"HTTPConnection(host='vigortvn.com', port=80): Failed to establish a new connection: [Errno 111] Connection refused\")"
  },
  "manimanispa.com": {
-  "down": false
+  "down": true,
+  "since": 1797823348.5431285,
+  "last_alert": 1797823348.5431285,
+  "alerts": 1,
+  "error": "Không kết nối được: NewConnectionError(\"HTTPConnection(host='manimanispa.com', port=80): Failed to establish a new connection: [Errno 111] Connection refused\")"
  },
  "ztastone.com": {
   "down": false
  },
  "thuydungcoffee.com": {
-  "down": false
+  "down": true,
+  "since": 1797823348.5431285,
+  "last_alert": 1797823348.5431285,
+  "alerts": 1,
+  "error": "Quá thời gian phản hồi (15s)"
  },
  "xgreenfarm.com": {
   "down": false
@@ -45,10 +61,18 @@
   "down": false
  },
  "tourforyou.com.vn": {
-  "down": false
+  "down": true,
+  "since": 1797823348.5431285,
+  "last_alert": 1797823348.5431285,
+  "alerts": 1,
+  "error": "Không kết nối được: NewConnectionError(\"HTTPConnection(host='tourforyou.com.vn', port=80): Failed to establish a new connection: [Errno 111] Connection refused\")"
  },
  "clovergroupvn.com": {
-  "down": false
+  "down": true,
+  "since": 1797823348.5431285,
+  "last_alert": 1797823348.5431285,
+  "alerts": 1,
+  "error": "Không kết nối được: NewConnectionError(\"HTTPConnection(host='clovergroupvn.com', port=80): Failed to establish a new connection: [Errno 111] Connection refused\")"
  },
  "hoanglan.com.vn": {
   "down": false
