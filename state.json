@@ -67,6 +67,10 @@
   "down": false
  },
  "thevietnamcompass.com": {
-  "down": false
+  "down": true,
+  "since": 1797824654.6606438,
+  "last_alert": 1797824654.6606438,
+  "alerts": 1,
+  "error": "Không kết nối được: NewConnectionError(\"HTTPConnection(host='thevietnamcompass.com', port=80): Failed to establish a new connection: [Errno 111] Connection refused\")"
  }
 }
