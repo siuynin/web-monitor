@@ -1,17 +1,9 @@
 {
  "babysun.edu.vn": {
-  "down": true,
-  "since": 1797824989.8710625,
-  "last_alert": 1797824989.8710625,
-  "alerts": 1,
-  "error": "Không kết nối được: NewConnectionError(\"HTTPConnection(host='babysun.edu.vn', port=80): Failed to establish a new connection: [Errno 111] Connection refused\")"
+  "down": false
  },
  "bpidoor.com": {
-  "down": true,
-  "since": 1797824989.8710625,
-  "last_alert": 1797824989.8710625,
-  "alerts": 1,
-  "error": "Không kết nối được: NewConnectionError(\"HTTPConnection(host='bpidoor.com', port=80): Failed to establish a new connection: [Errno 111] Connection refused\")"
+  "down": false
  },
  "tomgiongso1.vn": {
   "down": false
@@ -23,11 +15,7 @@
   "down": false
  },
  "manimanispa.com": {
-  "down": true,
-  "since": 1797824989.8710625,
-  "last_alert": 1797824989.8710625,
-  "alerts": 1,
-  "error": "Không kết nối được: NewConnectionError(\"HTTPConnection(host='manimanispa.com', port=80): Failed to establish a new connection: [Errno 111] Connection refused\")"
+  "down": false
  },
  "ztastone.com": {
   "down": false
