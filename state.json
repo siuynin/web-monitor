@@ -18,11 +18,7 @@
   "down": false
  },
  "ztastone.com": {
-  "down": true,
-  "since": 1797823564.9031408,
-  "last_alert": 1797823564.9031408,
-  "alerts": 1,
-  "error": "Không kết nối được: NewConnectionError(\"HTTPConnection(host='ztastone.com', port=80): Failed to establish a new connection: [Errno 111] Connection refused\")"
+  "down": false
  },
  "thuydungcoffee.com": {
   "down": false
@@ -52,11 +48,7 @@
   "down": false
  },
  "clovergroupvn.com": {
-  "down": true,
-  "since": 1797823564.9031408,
-  "last_alert": 1797823564.9031408,
-  "alerts": 1,
-  "error": "Không kết nối được: NewConnectionError(\"HTTPConnection(host='clovergroupvn.com', port=80): Failed to establish a new connection: [Errno 111] Connection refused\")"
+  "down": false
  },
  "hoanglan.com.vn": {
   "down": false

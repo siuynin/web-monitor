@@ -199,3 +199,5 @@
 2026-12-21 10:22:47,clovergroupvn.com,KHÔI PHỤC,sau 26 giây
 2026-12-21 10:25:57,ztastone.com,LỖI,"Không kết nối được: NewConnectionError(""HTTPConnection(host='ztastone.com', port=80): Failed to establish a new connection: [Errno 111] Connection refused"")"
 2026-12-21 10:25:56,clovergroupvn.com,LỖI,"Không kết nối được: NewConnectionError(""HTTPConnection(host='clovergroupvn.com', port=80): Failed to establish a new connection: [Errno 111] Connection refused"")"
+2026-12-21 10:26:46,ztastone.com,KHÔI PHỤC,sau 44 giây
+2026-12-21 10:26:47,clovergroupvn.com,KHÔI PHỤC,sau 44 giây
