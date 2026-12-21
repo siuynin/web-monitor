@@ -31,7 +31,7 @@
   "since": 1797885118.703071,
   "last_alert": 1797885360.5889215,
   "alerts": 1,
-  "error": "Quá thời gian phản hồi (15s)"
+  "error": "HTTP 500 Internal Server Error"
  },
  "lalisa.edu.vn": {
   "down": false
