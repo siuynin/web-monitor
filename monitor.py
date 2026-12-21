@@ -83,7 +83,8 @@ def load_config():
         "slow_ms": m.getint("slow_threshold_ms", 0),
         "remind_minutes": m.getint("remind_minutes", 60),
         "max_alerts": m.getint("max_alerts_per_domain", 5),
-        "workers": m.getint("workers", 20),
+        "workers": m.getint("workers", 5),
+        "confirm_minutes": m.getfloat("confirm_minutes", 3),
         "email": {
             "enabled": e.getboolean("enabled", True),
             "host": e.get("smtp_host", "smtp.gmail.com"),
@@ -201,9 +202,10 @@ def check_once(site, timeout):
             if "getaddrinfo" in s or "NameResolution" in s or "Name or service" in s:
                 last_err = "Không phân giải được tên miền (DNS lỗi / hết hạn domain)"
                 break
-            last_err = f"Không kết nối được: {_short(ex)}"
+            err = f"Không kết nối được: {_short(ex)}"
+            last_err = last_err or err  # giữ lỗi của HTTPS (lần thử chính), không ghi đè bằng lỗi HTTP dự phòng
         except Exception as ex:
-            last_err = f"Lỗi: {_short(ex)}"
+            last_err = last_err or f"Lỗi: {_short(ex)}"
     return {"ok": False, "code": None, "ms": None, "error": last_err, "final_url": urls[0]}
 
 
@@ -452,8 +454,18 @@ def run_cycle(cfg, state):
         st = state.get(key, {"down": False})
         if not r["ok"]:
             if not st["down"]:
-                st = {"down": True, "since": now, "last_alert": 0, "alerts": 0}
-                history.append([r["checked_at"], r["site"], "LỖI", r["error"]])
+                # Chỉ coi là sự cố khi lỗi kéo dài liên tục >= confirm_minutes; các lần chập chờn
+                # vài chục giây (máy chủ tạm từ chối kết nối...) chỉ ghi log, không gửi email.
+                first = st.get("fail_since", now)
+                if now - first < cfg["confirm_minutes"] * 60:
+                    if "fail_since" not in st:
+                        log.info("NGHI %-30s %s (chờ xác nhận %g phút)", r["site"], r["error"],
+                                 cfg["confirm_minutes"])
+                    state[key] = {"down": False, "fail_since": first, "error": r["error"]}
+                    continue
+                st = {"down": True, "since": first, "last_alert": 0, "alerts": 0}
+                history.append([datetime.fromtimestamp(first).strftime("%Y-%m-%d %H:%M:%S"),
+                                r["site"], "LỖI", r["error"]])
                 log.warning("LỖI  %-30s %s", r["site"], r["error"])
             st["error"] = r["error"]
             sent = st.get("alerts", 1)
@@ -471,6 +483,9 @@ def run_cycle(cfg, state):
                 recovered.append(r)
                 history.append([r["checked_at"], r["site"], "KHÔI PHỤC", f"sau {r['down_for']}"])
                 log.info("OK   %-30s đã hoạt động lại sau %s", r["site"], r["down_for"])
+            elif "fail_since" in st:
+                log.info("OK   %-30s chỉ chập chờn %s, không báo", r["site"],
+                         fmt_duration(now - st["fail_since"]))
             st = {"down": False}
         state[key] = st
 
