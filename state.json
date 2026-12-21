@@ -21,11 +21,7 @@
   "down": false
  },
  "thuydungcoffee.com": {
-  "down": true,
-  "since": 1797835097.0297403,
-  "last_alert": 1797835294.1693847,
-  "alerts": 1,
-  "error": "Quá thời gian phản hồi (15s)"
+  "down": false
  },
  "xgreenfarm.com": {
   "down": false
