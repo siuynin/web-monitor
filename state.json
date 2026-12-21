@@ -25,7 +25,7 @@
   "since": 1797823769.9424124,
   "last_alert": 1797823769.9424124,
   "alerts": 1,
-  "error": "Không kết nối được: NewConnectionError(\"HTTPConnection(host='thuydungcoffee.com', port=80): Failed to establish a new connection: [Errno 111] Connection refused\")"
+  "error": "Quá thời gian phản hồi (15s)"
  },
  "xgreenfarm.com": {
   "down": false
@@ -67,10 +67,6 @@
   "down": false
  },
  "thevietnamcompass.com": {
-  "down": true,
-  "since": 1797824654.6606438,
-  "last_alert": 1797824654.6606438,
-  "alerts": 1,
-  "error": "Không kết nối được: NewConnectionError(\"HTTPConnection(host='thevietnamcompass.com', port=80): Failed to establish a new connection: [Errno 111] Connection refused\")"
+  "down": false
  }
 }
