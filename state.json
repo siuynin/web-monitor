@@ -1,76 +1,36 @@
 {
  "babysun.edu.vn": {
-  "down": true,
-  "since": 1798076440.254705,
-  "last_alert": 1798076719.3730495,
-  "alerts": 1,
-  "error": "Quá thời gian phản hồi (15s)"
+  "down": false
  },
  "bpidoor.com": {
-  "down": true,
-  "since": 1798076440.254705,
-  "last_alert": 1798076719.3730495,
-  "alerts": 1,
-  "error": "Quá thời gian phản hồi (15s)"
+  "down": false
  },
  "tomgiongso1.vn": {
-  "down": true,
-  "since": 1798076440.254705,
-  "last_alert": 1798076719.3730495,
-  "alerts": 1,
-  "error": "Quá thời gian phản hồi (15s)"
+  "down": false
  },
  "congty304.com": {
-  "down": true,
-  "since": 1798076440.254705,
-  "last_alert": 1798076719.3730495,
-  "alerts": 1,
-  "error": "Quá thời gian phản hồi (15s)"
+  "down": false
  },
  "vigortvn.com": {
-  "down": true,
-  "since": 1798076440.254705,
-  "last_alert": 1798076719.3730495,
-  "alerts": 1,
-  "error": "Quá thời gian phản hồi (15s)"
+  "down": false
  },
  "manimanispa.com": {
-  "down": true,
-  "since": 1798076440.254705,
-  "last_alert": 1798076719.3730495,
-  "alerts": 1,
-  "error": "Quá thời gian phản hồi (15s)"
+  "down": false
  },
  "ztastone.com": {
-  "down": true,
-  "since": 1798076440.254705,
-  "last_alert": 1798076719.3730495,
-  "alerts": 1,
-  "error": "Quá thời gian phản hồi (15s)"
+  "down": false
  },
  "thuydungcoffee.com": {
-  "down": true,
-  "since": 1798076440.254705,
-  "last_alert": 1798076719.3730495,
-  "alerts": 1,
-  "error": "Quá thời gian phản hồi (15s)"
+  "down": false
  },
  "xgreenfarm.com": {
-  "down": true,
-  "since": 1798076440.254705,
-  "last_alert": 1798076719.3730495,
-  "alerts": 1,
-  "error": "Quá thời gian phản hồi (15s)"
+  "down": false
  },
  "thuexedulichtaynguyen.com": {
   "down": false
  },
  "lalisa.edu.vn": {
-  "down": true,
-  "since": 1798076440.254705,
-  "last_alert": 1798076719.3730495,
-  "alerts": 1,
-  "error": "Quá thời gian phản hồi (15s)"
+  "down": false
  },
  "batdongsangl.com": {
   "down": false
