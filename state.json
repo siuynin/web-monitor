@@ -73,80 +73,36 @@
   "error": "Quá thời gian phản hồi (15s)"
  },
  "batdongsangl.com": {
-  "down": true,
-  "since": 1798076440.254705,
-  "last_alert": 1798076719.3730495,
-  "alerts": 1,
-  "error": "Quá thời gian phản hồi (15s)"
+  "down": false
  },
  "linkcons.com.vn": {
-  "down": true,
-  "since": 1798076440.254705,
-  "last_alert": 1798076719.3730495,
-  "alerts": 1,
-  "error": "Quá thời gian phản hồi (15s)"
+  "down": false
  },
  "sieuthitourtoancau.com": {
-  "down": true,
-  "since": 1798076440.254705,
-  "last_alert": 1798076719.3730495,
-  "alerts": 1,
-  "error": "Quá thời gian phản hồi (15s)"
+  "down": false
  },
  "vietkimfruit.vn": {
-  "down": true,
-  "since": 1798076440.254705,
-  "last_alert": 1798076719.3730495,
-  "alerts": 1,
-  "error": "Quá thời gian phản hồi (15s)"
+  "down": false
  },
  "tourforyou.com.vn": {
-  "down": true,
-  "since": 1798076440.254705,
-  "last_alert": 1798076719.3730495,
-  "alerts": 1,
-  "error": "Quá thời gian phản hồi (15s)"
+  "down": false
  },
  "clovergroupvn.com": {
-  "down": true,
-  "since": 1798076440.254705,
-  "last_alert": 1798076719.3730495,
-  "alerts": 1,
-  "error": "Quá thời gian phản hồi (15s)"
+  "down": false
  },
  "hoanglan.com.vn": {
-  "down": true,
-  "since": 1798076440.254705,
-  "last_alert": 1798076719.3730495,
-  "alerts": 1,
-  "error": "Quá thời gian phản hồi (15s)"
+  "down": false
  },
  "kingmacca.com.vn": {
-  "down": true,
-  "since": 1798076440.254705,
-  "last_alert": 1798076719.3730495,
-  "alerts": 1,
-  "error": "Quá thời gian phản hồi (15s)"
+  "down": false
  },
  "marketingtoancaudx.com": {
-  "down": true,
-  "since": 1798076440.254705,
-  "last_alert": 1798076719.3730495,
-  "alerts": 1,
-  "error": "Quá thời gian phản hồi (15s)"
+  "down": false
  },
  "taxiquynhon7724h.com": {
-  "down": true,
-  "since": 1798076440.254705,
-  "last_alert": 1798076719.3730495,
-  "alerts": 1,
-  "error": "Quá thời gian phản hồi (15s)"
+  "down": false
  },
  "thevietnamcompass.com": {
-  "down": true,
-  "since": 1798076440.254705,
-  "last_alert": 1798076719.3730495,
-  "alerts": 1,
-  "error": "Quá thời gian phản hồi (15s)"
+  "down": false
  }
 }
